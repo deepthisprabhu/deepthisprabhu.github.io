@@ -1,0 +1,1 @@
+November 2026: Newsreader + Inter typography; prominent publication metrics (18 papers, 5 first-author, 136 citations as listed in source); extended contact area; no photo added; original Hanle image retained. Update citation counts manually as they change. No contact form is included because static hosting requires a form service.
